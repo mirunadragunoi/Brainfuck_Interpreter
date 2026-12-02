@@ -1,0 +1,2 @@
+Brainfuck este un limbaj esoteric.
+Are doar opt instructiuni!
